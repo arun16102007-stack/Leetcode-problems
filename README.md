@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/0011-container-with-most-water) |
 | [1992-find-all-groups-of-farmland](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Depth-First Search
 |  |
@@ -17,4 +18,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
