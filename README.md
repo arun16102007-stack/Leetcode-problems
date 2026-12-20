@@ -37,9 +37,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0203-remove-linked-list-elements](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/0203-remove-linked-list-elements) |
 | [0509-fibonacci-number](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/0509-fibonacci-number) |
+## Linked List
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/0203-remove-linked-list-elements) |
 <!---LeetCode Topics End-->
