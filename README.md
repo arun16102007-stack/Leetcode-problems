@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
 |  |
@@ -64,4 +65,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
