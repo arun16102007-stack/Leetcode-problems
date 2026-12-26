@@ -53,11 +53,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/0205-isomorphic-strings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/0205-isomorphic-strings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
