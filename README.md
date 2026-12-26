@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/0011-container-with-most-water) |
 | [1992-find-all-groups-of-farmland](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
+| [3842-toggle-light-bulbs](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -61,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -69,4 +72,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/0319-bulb-switcher) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
