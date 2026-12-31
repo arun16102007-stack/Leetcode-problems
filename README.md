@@ -78,4 +78,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/3842-toggle-light-bulbs) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/arun16102007-stack/Leetcode-problems/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
